@@ -1,5 +1,35 @@
 [
   {
+    "dedupeKey": "job:300df8b5-c729-434f-b083-228a113582cd",
+    "companyId": "company_adf934c7126cde9a756695d296f8bbec",
+    "company": "eBay",
+    "companyDomain": "ebay.com",
+    "role": "MTS 2, AI Platforms",
+    "applyUrl": "https://www.landed.jobs/jobs/300df8b5-c729-434f-b083-228a113582cd?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A300df8b5-c729-434f-b083-228a113582cd",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "LLMs",
+      "vLLM",
+      "observability",
+      "Python",
+      "Go",
+      "PyTorch"
+    ],
+    "posted": "2026-12-28T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$50.6B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:6e187a63-6923-4084-9092-99c4320af64e",
     "companyId": "company_9ad7eba1595b4d06fa6c04bf28ee9ebb",
     "company": "CHAOS Industries",
@@ -22,6 +52,34 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$4.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c74560d2-5abe-442c-8533-feddba1accea",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/c74560d2-5abe-442c-8533-feddba1accea?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ac74560d2-5abe-442c-8533-feddba1accea",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "AI agents",
+      "LLMs",
+      "TypeScript",
+      "React"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
     ]
   },
   {
@@ -1021,6 +1079,37 @@
     ]
   },
   {
+    "dedupeKey": "job:17891f72-50f3-4749-888b-49949d2b9948",
+    "companyId": "company_adf934c7126cde9a756695d296f8bbec",
+    "company": "eBay",
+    "companyDomain": "ebay.com",
+    "role": "Staff Agentic AI Engineer, MTS 2",
+    "applyUrl": "https://www.landed.jobs/jobs/17891f72-50f3-4749-888b-49949d2b9948?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A17891f72-50f3-4749-888b-49949d2b9948",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "staff",
+    "skills": [
+      "agent orchestration",
+      "distributed systems",
+      "microservices",
+      "SQL",
+      "LLMs",
+      "RAG",
+      "embeddings"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$50.6B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:74109ab0-e989-40d3-93e6-a61b62fd850a",
     "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
     "company": "Micron",
@@ -1501,6 +1590,38 @@
     ]
   },
   {
+    "dedupeKey": "job:4fc60056-a2d0-47ae-a46b-e223f33818ce",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/4fc60056-a2d0-47ae-a46b-e223f33818ce?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A4fc60056-a2d0-47ae-a46b-e223f33818ce",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "staff",
+    "skills": [
+      "autonomous or multi-agent systems",
+      "adversarial learning",
+      "reinforcement learning",
+      "model post-training",
+      "synthetic data",
+      "architecting and building end-to-end AI systems",
+      "building AI systems for high-volume, latency-sensitive cybersecurity environments",
+      "architecting and building extensible AI or agentic platforms"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:a3ad6ee3-23d7-4b23-a525-f4d4c1159211",
     "companyId": "company_94331af4b4c9f156400dd00933f4ad34",
     "company": "CoreWeave",
@@ -1812,37 +1933,6 @@
     ]
   },
   {
-    "dedupeKey": "job:17891f72-50f3-4749-888b-49949d2b9948",
-    "companyId": "company_adf934c7126cde9a756695d296f8bbec",
-    "company": "eBay",
-    "companyDomain": "ebay.com",
-    "role": "Staff Agentic AI Engineer, MTS 2",
-    "applyUrl": "https://www.landed.jobs/jobs/17891f72-50f3-4749-888b-49949d2b9948?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A17891f72-50f3-4749-888b-49949d2b9948",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "agent orchestration",
-      "distributed systems",
-      "microservices",
-      "SQL",
-      "LLMs",
-      "RAG",
-      "embeddings"
-    ],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$50.6B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:311eda5d-d4c9-4720-80e5-547aef8e80a3",
     "companyId": "company_6268792d1010ee198befb473acab3907",
     "company": "Salesforce",
@@ -1996,34 +2086,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c74560d2-5abe-442c-8533-feddba1accea",
-    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
-    "company": "CrowdStrike",
-    "companyDomain": "crowdstrike.com",
-    "role": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/c74560d2-5abe-442c-8533-feddba1accea?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ac74560d2-5abe-442c-8533-feddba1accea",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "AI agents",
-      "LLMs",
-      "TypeScript",
-      "React"
-    ],
-    "posted": "2026-12-03T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$194B valuation"
     ]
   },
   {
@@ -2447,6 +2509,57 @@
     "companyBadges": [
       "$14.9B valuation",
       "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5c99b561-92ed-4580-962a-4cb83f60d793",
+    "companyId": "company_dcb4a61512a7d1bf705fecb96527f0f8",
+    "company": "Handshake",
+    "companyDomain": "joinhandshake.com",
+    "role": "Principal Founding Engineer, LLM Safety",
+    "applyUrl": "https://www.landed.jobs/jobs/5c99b561-92ed-4580-962a-4cb83f60d793?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A5c99b561-92ed-4580-962a-4cb83f60d793",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY",
+      "Seattle, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-28T22:16:56.390Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fa4a046f-6538-43fa-be82-20a8069abb74",
+    "companyId": "company_5b085e25022b9dffc4c586b6f0d39829",
+    "company": "GC AI",
+    "companyDomain": "gc.ai",
+    "role": "Member of Technical Staff, Applied Research",
+    "applyUrl": "https://www.landed.jobs/jobs/fa4a046f-6538-43fa-be82-20a8069abb74?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Afa4a046f-6538-43fa-be82-20a8069abb74",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "staff",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-28T22:13:58.242Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$560M valuation",
+      "Series B"
     ]
   },
   {
@@ -3046,6 +3159,43 @@
     ]
   },
   {
+    "dedupeKey": "job:06806ede-48f9-4c04-b0bc-d2af7ece324d",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Full-stack Engineer 4, Agentic Orchestration",
+    "applyUrl": "https://www.landed.jobs/jobs/06806ede-48f9-4c04-b0bc-d2af7ece324d?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A06806ede-48f9-4c04-b0bc-d2af7ece324d",
+    "location": "New York City, NY +2",
+    "locations": [
+      "New York City, NY",
+      "Richmond, VA",
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "AI agents",
+      "microservices",
+      "AWS",
+      "Azure",
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "Java",
+      "Go",
+      "Rust",
+      "C#",
+      "Scala"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:380eeba5-e0c5-4244-80b6-2c438126367c",
     "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
     "company": "Capital One",
@@ -3510,6 +3660,36 @@
     "companyTier": "B",
     "companyBadges": [
       "$24.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8189e317-5f61-4bcf-acc3-dfcc7ead4da7",
+    "companyId": "company_0b390856f26b184641aee4406f46078d",
+    "company": "PTC",
+    "companyDomain": "ptc.com",
+    "role": "Senior Principal AI Software Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/8189e317-5f61-4bcf-acc3-dfcc7ead4da7?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A8189e317-5f61-4bcf-acc3-dfcc7ead4da7",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "large language models",
+      "agentic workflows",
+      "distributed systems",
+      "microservices",
+      "Python",
+      "observability"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$15.8B valuation",
       "Public"
     ]
   },
@@ -3982,41 +4162,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$1.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3d238d18-cf29-4f45-be9d-7b7b43cbfdc6",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "AI Engineer 5 (FM Hosting, LLM Inference)",
-    "applyUrl": "https://www.landed.jobs/jobs/3d238d18-cf29-4f45-be9d-7b7b43cbfdc6?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A3d238d18-cf29-4f45-be9d-7b7b43cbfdc6",
-    "location": "San Jose, CA +4",
-    "locations": [
-      "San Jose, CA",
-      "San Francisco, CA",
-      "McLean, VA",
-      "Cambridge, MA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Java",
-      "Go",
-      "Scala",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "agentic workflows"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
       "Public"
     ]
   },
@@ -4805,33 +4950,163 @@
     ]
   },
   {
-    "dedupeKey": "job:b636bc51-13ee-4078-9ba0-07d229a2ad91",
-    "companyId": "company_455ee687bba04f8b3ad62686928252cd",
-    "company": "Visa",
-    "companyDomain": "visa.com",
-    "role": "Lead SW Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/b636bc51-13ee-4078-9ba0-07d229a2ad91?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ab636bc51-13ee-4078-9ba0-07d229a2ad91",
-    "location": "Austin, TX",
+    "dedupeKey": "job:5b80142a-d167-4943-9833-1e6bccb911fd",
+    "companyId": "company_ff83b70a618340e8809d6f1f0f91d2ce",
+    "company": "Diné Development Corporation",
+    "companyDomain": "ddc-dine.com",
+    "role": "IT Agentic Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/5b80142a-d167-4943-9833-1e6bccb911fd?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A5b80142a-d167-4943-9833-1e6bccb911fd",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "Austin, TX"
+      "Remote"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "LLMs",
+      "RAG",
+      "prompting"
+    ],
+    "posted": "2026-12-29T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b1250945-9c4f-4621-ada9-1dd53c2fb5d0",
+    "companyId": "company_34bbec2dc1eddb091524820895986a46",
+    "company": "Rush Street Interactive",
+    "companyDomain": "rushstreetinteractive.com",
+    "role": "Principal Engineer, AI Agents, Harnesses and Applied AI",
+    "applyUrl": "https://www.landed.jobs/jobs/b1250945-9c4f-4621-ada9-1dd53c2fb5d0?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ab1250945-9c4f-4621-ada9-1dd53c2fb5d0",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "AI Agents"
+    ],
+    "posted": "2026-12-28T22:36:18.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9aa39065-7f5f-4b23-989e-e5128c494a69",
+    "companyId": "company_70ca794246ad64ed4f25c7280c8a09f1",
+    "company": "Aquant",
+    "companyDomain": "aquant.io",
+    "role": "Solution Architect, Agentic AI",
+    "applyUrl": "https://www.landed.jobs/jobs/9aa39065-7f5f-4b23-989e-e5128c494a69?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A9aa39065-7f5f-4b23-989e-e5128c494a69",
+    "location": "Newton, MA",
+    "locations": [
+      "Newton, MA"
     ],
     "remote": "hybrid",
     "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
+    "family": "developer_relations_solutions",
+    "level": "senior",
     "skills": [
-      "observability",
-      "RAG",
-      "prompt engineering",
-      "vector databases",
       "LLM",
-      "LLM evaluation"
+      "observability"
     ],
-    "posted": "2026-11-30T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-28T19:42:48.858Z",
+    "companyTier": "C",
     "companyBadges": [
-      "Public"
+      "Series B"
     ]
+  },
+  {
+    "dedupeKey": "job:395821c4-cd14-425c-bba6-e97caaa3494e",
+    "companyId": "company_2d983a287cf72ba75e2ba13a79c055f1",
+    "company": "Syncreon",
+    "companyDomain": "syncreon.com",
+    "role": "Sr. Full Stack Developer - AI/LLM - W2 position",
+    "applyUrl": "https://www.landed.jobs/jobs/395821c4-cd14-425c-bba6-e97caaa3494e?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A395821c4-cd14-425c-bba6-e97caaa3494e",
+    "location": "Plano, TX",
+    "locations": [
+      "Plano, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "JavaScript",
+      "Angular",
+      "Java",
+      "SQL",
+      "PostgreSQL",
+      "continuous integration",
+      "Kubernetes",
+      "LLM"
+    ],
+    "posted": "2026-12-28T15:45:56.370Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c4bf14e1-ccbf-41f7-b540-a69dc0b1f945",
+    "companyId": "company_2534842b227ac9893adef039e1fb8d28",
+    "company": "Bridgeway Benefit Technologies",
+    "companyDomain": "bridgewaybentech.com",
+    "role": "AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c4bf14e1-ccbf-41f7-b540-a69dc0b1f945?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ac4bf14e1-ccbf-41f7-b540-a69dc0b1f945",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Tampa, FL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "RAG",
+      "agentic workflows",
+      "LLM",
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS",
+      "Terraform",
+      "Databricks",
+      "Azure",
+      "CI/CD",
+      "PostgreSQL"
+    ],
+    "posted": "2026-12-28T15:37:11.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5b219531-34ad-4c43-831a-d1040fd1382a",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "AI Model Testing Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/5b219531-34ad-4c43-831a-d1040fd1382a?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A5b219531-34ad-4c43-831a-d1040fd1382a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Hilliard, OH"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "observability",
+      "LLM",
+      "vector search",
+      "CI/CD"
+    ],
+    "posted": "2026-12-28T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:f51a4a2b-4c8f-4390-9f37-0cc90626415e",
@@ -6048,35 +6323,6 @@
     ]
   },
   {
-    "dedupeKey": "job:b0707cef-a948-4790-bece-b8dc0596ec0c",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Cybersecurity AI Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/b0707cef-a948-4790-bece-b8dc0596ec0c?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ab0707cef-a948-4790-bece-b8dc0596ec0c",
-    "location": "Allen Park, MI",
-    "locations": [
-      "Allen Park, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "LLM",
-      "agent orchestration",
-      "BigQuery",
-      "retrieval-augmented generation",
-      "vector search",
-      "Python",
-      "observability",
-      "LLM evaluation"
-    ],
-    "posted": "2026-12-18T14:51:21.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:2e0c06f9-a367-4961-a8be-6057e40a7831",
     "companyId": "company_c575fcc510c9f5425f2eaad44e70562b",
     "company": "Hamsa",
@@ -6994,6 +7240,34 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:c5acfa39-8d44-4d8f-8c94-4f079cf51bcf",
+    "companyId": "company_b731f42a45a085b0f990e499c57df05a",
+    "company": "BigPanda",
+    "companyDomain": "bigpanda.io",
+    "role": "Senior Software Engineer, AI SRE",
+    "applyUrl": "https://www.landed.jobs/jobs/c5acfa39-8d44-4d8f-8c94-4f079cf51bcf?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ac5acfa39-8d44-4d8f-8c94-4f079cf51bcf",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "LLMs",
+      "RAG",
+      "vector databases",
+      "AI agents",
+      "prompting"
+    ],
+    "posted": "2026-12-16T11:07:39.636Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series E"
+    ]
+  },
+  {
     "dedupeKey": "job:4c7526a7-268b-4a7d-931f-6c78b60bc692",
     "companyId": "company_94580b16ee9e899ecbf4d63cfd60d7d2",
     "company": "Kindgeek",
@@ -7527,25 +7801,28 @@
     ]
   },
   {
-    "dedupeKey": "job:0b1c666a-0f20-4c2f-a269-a8c379289730",
-    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
-    "company": "Brightvision",
-    "companyDomain": "brightvision.com",
-    "role": "AI Agent Application Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/0b1c666a-0f20-4c2f-a269-a8c379289730?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A0b1c666a-0f20-4c2f-a269-a8c379289730",
+    "dedupeKey": "job:04b60226-68e0-4218-ae79-33dbf1fb113a",
+    "companyId": "company_5dda548ff2039c5fba02d930cee50eeb",
+    "company": "Cable One/Sparklight",
+    "companyDomain": "cableone.biz",
+    "role": "Senior AI/ML Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/04b60226-68e0-4218-ae79-33dbf1fb113a?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A04b60226-68e0-4218-ae79-33dbf1fb113a",
     "location": "🌐 Remote (US)",
     "locations": [
-      "Papillion, NE"
+      "US"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "ai_machine_learning",
     "level": "senior",
     "skills": [
+      "agentic systems",
       "Python",
-      "observability",
-      "LLM",
-      "vector search",
+      "large language models",
+      "retrieval-augmented generation",
+      "model evaluation",
+      "REST APIs",
+      "vector databases",
       "CI/CD"
     ],
     "posted": "2026-12-15T00:00:00.000Z",
@@ -8382,285 +8659,6 @@
       "embeddings"
     ],
     "posted": "2026-12-11T13:23:56.379Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ac78af29-cc55-4008-a321-e96a61e816c5",
-    "companyId": "company_935f9b72e58ee978f6ff7b7695679d03",
-    "company": "Kharon",
-    "companyDomain": "kharon.com",
-    "role": "Senior AI Engineer, AI Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/ac78af29-cc55-4008-a321-e96a61e816c5?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Aac78af29-cc55-4008-a321-e96a61e816c5",
-    "location": "Denver, CO",
-    "locations": [
-      "Denver, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "fine-tuning",
-      "agent orchestration",
-      "AWS",
-      "CI/CD",
-      "Python",
-      "PySpark",
-      "RAG",
-      "Docker"
-    ],
-    "posted": "2026-12-11T13:23:28.040Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b810a355-d44e-4271-a1f1-18186a2974d6",
-    "companyId": "company_935f9b72e58ee978f6ff7b7695679d03",
-    "company": "Kharon",
-    "companyDomain": "kharon.com",
-    "role": "AI Engineer, AI Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/b810a355-d44e-4271-a1f1-18186a2974d6?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ab810a355-d44e-4271-a1f1-18186a2974d6",
-    "location": "Denver, CO",
-    "locations": [
-      "Denver, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "fine-tuning",
-      "agent orchestration",
-      "AWS",
-      "CI/CD",
-      "Python",
-      "PySpark",
-      "RAG",
-      "Docker"
-    ],
-    "posted": "2026-12-11T13:23:28.040Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:c49ec06a-323f-4941-a4c7-7c74c96ccb5b",
-    "companyId": "company_935f9b72e58ee978f6ff7b7695679d03",
-    "company": "Kharon",
-    "companyDomain": "kharon.com",
-    "role": "Senior AI Engineer, AI Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/c49ec06a-323f-4941-a4c7-7c74c96ccb5b?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ac49ec06a-323f-4941-a4c7-7c74c96ccb5b",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "fine-tuning",
-      "agent orchestration",
-      "AWS",
-      "CI/CD",
-      "Python",
-      "PySpark",
-      "RAG",
-      "Docker"
-    ],
-    "posted": "2026-12-11T13:23:28.040Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:003717bc-063f-43bf-b4df-5bfb21df9282",
-    "companyId": "company_59ab1f0108fc6d4e3a4f758d55c1fe67",
-    "company": "Netic",
-    "companyDomain": "netic.ai",
-    "role": "Forward Deployed Engineer (New Grad)",
-    "applyUrl": "https://www.landed.jobs/jobs/003717bc-063f-43bf-b4df-5bfb21df9282?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A003717bc-063f-43bf-b4df-5bfb21df9282",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "entry",
-    "skills": [
-      "Databricks",
-      "Python",
-      "TypeScript",
-      "Node",
-      "React",
-      "LLM",
-      "RAG",
-      "fine-tuning",
-      "vector databases"
-    ],
-    "posted": "2026-12-11T01:20:54.748Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:414fcf4b-fe3e-437a-8fba-440fd8cb2d5f",
-    "companyId": "company_ba00d8f00678c8ac5e7282812f67028e",
-    "company": "Trellix",
-    "companyDomain": "trellix.com",
-    "role": "Software Development Engineer – Agentic AI",
-    "applyUrl": "https://www.landed.jobs/jobs/414fcf4b-fe3e-437a-8fba-440fd8cb2d5f?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A414fcf4b-fe3e-437a-8fba-440fd8cb2d5f",
-    "location": "Frisco, TX",
-    "locations": [
-      "Frisco, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "agentic workflows",
-      "Python",
-      "CI/CD",
-      "LLMs",
-      "vLLM"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:62bc612e-cacf-4b99-9f06-d2899e6caa50",
-    "companyId": "company_2546fb2953c3c536bd86a2e8eb12664f",
-    "company": "Parsons Corporation",
-    "companyDomain": "parsons.com",
-    "role": "AI/ML Automation Engineer/Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/62bc612e-cacf-4b99-9f06-d2899e6caa50?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A62bc612e-cacf-4b99-9f06-d2899e6caa50",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Java",
-      "C#",
-      "GraphQL",
-      "microservices",
-      "LLM"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b89f9ad9-1f37-4506-bde7-1af979efc966",
-    "companyId": "company_9d19c1a5250aabdd9d9ffee1709ed18f",
-    "company": "Duck Creek Technologies",
-    "companyDomain": "duckcreek.com",
-    "role": "Senior Manager, Agentic Operations Platform Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/b89f9ad9-1f37-4506-bde7-1af979efc966?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Ab89f9ad9-1f37-4506-bde7-1af979efc966",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$2.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:cc8046cc-e5a2-4fde-9aa6-9a07c774ce8a",
-    "companyId": "company_2ae13fc543bf0359b28275828065e0b9",
-    "company": "Aresmgmt",
-    "companyDomain": "aresmgmt.com",
-    "role": "Senior Associate, AI Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/cc8046cc-e5a2-4fde-9aa6-9a07c774ce8a?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Acc8046cc-e5a2-4fde-9aa6-9a07c774ce8a",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "Python",
-      "Azure",
-      "RAG",
-      "prompt engineering",
-      "agentic workflows",
-      "vector search",
-      "Databricks",
-      "Model Serving"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ed1939e6-d7e2-4a21-b274-8793cd40be57",
-    "companyId": "company_dae10323b3e5dd59e1c4b3c0a2f2b668",
-    "company": "JM Family Enterprises",
-    "companyDomain": "jmfamily.com",
-    "role": "Lead Software Engineer - Champion Agentic SDLC Innovation",
-    "applyUrl": "https://www.landed.jobs/jobs/ed1939e6-d7e2-4a21-b274-8793cd40be57?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3Aed1939e6-d7e2-4a21-b274-8793cd40be57",
-    "location": "Deerfield Beach, FL",
-    "locations": [
-      "Deerfield Beach, FL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "AI agents",
-      ".NET",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:71437b2c-7898-4b8a-bbe7-f71d6b68362f",
-    "companyId": "company_2d2ee8930476f09380d406d5cf7828fa",
-    "company": "Dell Technologies",
-    "companyDomain": "dell.com",
-    "role": "Senior Principal Software Engineer – Agentic AI Development-IT",
-    "applyUrl": "https://www.landed.jobs/jobs/71437b2c-7898-4b8a-bbe7-f71d6b68362f?utm_source=github&utm_medium=referral&utm_campaign=github-llm-engineer-jobs&utm_content=job%3A71437b2c-7898-4b8a-bbe7-f71d6b68362f",
-    "location": "Round Rock, TX",
-    "locations": [
-      "Round Rock, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "principal",
-    "skills": [
-      "AI agents",
-      "Python",
-      "SQL",
-      "CI/CD",
-      "observability",
-      "Azure",
-      "Salesforce"
-    ],
-    "posted": "2026-12-10T21:54:08.000Z",
     "companyTier": "U",
     "companyBadges": []
   }
